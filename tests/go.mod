@@ -7,10 +7,10 @@ toolchain go1.27.4
 require (
 	github.com/roadrunner-server/config/v6 v6.0.1
 	github.com/roadrunner-server/endure/v2 v2.7.2
-	github.com/roadrunner-server/goridge/v4 v4.0.1
+	github.com/roadrunner-server/goridge/v4 v4.0.2
 	github.com/roadrunner-server/informer/v6 v6.0.0
 	github.com/roadrunner-server/logger/v6 v6.0.1
-	github.com/roadrunner-server/pool/v2 v2.0.0
+	github.com/roadrunner-server/pool/v2 v2.1.0
 	github.com/roadrunner-server/resetter/v6 v6.0.0
 	github.com/roadrunner-server/rpc/v6 v6.1.0
 	github.com/roadrunner-server/server/v6 v6.0.0
@@ -48,7 +48,7 @@ require (
 	go.uber.org/zap v1.28.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
